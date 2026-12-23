@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+  html { -webkit-text-size-adjust: 100%; scroll-padding: 80px; }
+  body { margin: 0; background: #f8fafc; -webkit-font-smoothing: antialiased; }
+  h1, h2, h3 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+  [hidden] { display: none !important; }
+  :focus-visible { outline: 3px solid rgb(var(--accent)); outline-offset: 2px; }
+  header.bg-brand :focus-visible { outline-color: #fff; }
+}
+@keyframes rise { from { transform: translateY(12px); opacity: 0; } }
+.toast { animation: rise .2s ease-out; }
+@media (prefers-reduced-motion: reduce) { .toast { animation: none; } * { transition: none !important; } }
